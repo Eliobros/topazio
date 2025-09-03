@@ -1,0 +1,123 @@
+/* ------------------ BASE ------------------ */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f1c;
+    color: white;
+}
+
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    margin-top: 60px;
+    color: #777;
+}
+
+/* ------------------ INTRO ------------------ */
+.intro {
+    background: linear-gradient(to right, #2b1055, #7597de);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.intro-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #eee;
+}
+
+/* ------------------ TEXTO ------------------ */
+.sobre-texto h3 {
+    font-size: 1.6rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #FFD700;
+}
+
+.sobre-texto p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.sobre-texto ul {
+    padding-left: 20px;
+    list-style-type: '✨ ';
+}
+
+.sobre-texto li {
+    font-size: 1rem;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+/* ------------------ RESPONSIVO ------------------ */
+@media (max-width: 768px) {
+    .intro h2 {
+        font-size: 2rem;
+    }
+
+    .intro p {
+        font-size: 1rem;
+    }
+
+    .sobre-texto h3 {
+        font-size: 1.3rem;
+    }
+
+    .sobre-texto p,
+    .sobre-texto li {
+        font-size: 0.95rem;
+    }
+}
+
+/* Botões de troca de idioma - TopazioVerse */
+.idioma-selector {
+    text-align: center;
+    padding: 15px 0;
+    background: linear-gradient(to right, #111 0%, #1a1a1a 100%);
+    border-bottom: 1px solid #222;
+    z-index: 999;
+}
+
+.idioma-selector a button {
+    background-color: #1c1c1c;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 10px 20px;
+    margin: 0 8px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px rgba(0, 255, 225, 0.1);
+}
+
+.idioma-selector a button:hover {
+    background-color: #2a2a2a;
+    color: #00ffe1;
+    border-color: #00ffe1;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px rgba(0, 255, 225, 0.3);
+}

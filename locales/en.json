@@ -1,0 +1,9 @@
+{
+  "menu": {
+    "home": "Home",
+    "ebooks": "eBooks",
+    "nfts": "NFTs",
+    "about": "About",
+    "contact": "Contact"
+  }
+}

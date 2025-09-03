@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGS0L16KWG"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-JGS0L16KWG');
+</script>
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start': new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5D9BQ644');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopazioVerse – Home</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/language.css" />
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+
+    <!-- i18next for translation -->
+    <script src="https://unpkg.com/i18next@22.4.9/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector@7.0.1/i18nextBrowserLanguageDetector.min.js">
+    </script>
+    <script src="/js/i18n.js"></script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D9BQ644" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Language Switcher Buttons -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Menu will be loaded here -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('menu.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('menu-container').innerHTML = data;
+            });
+    </script>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <div class="intro-content">
+            <h2>✨ Welcome to TopazioVerse</h2>
+            <p>Explore a universe where every NFT carries a legend.<br>Collect. Read. Live the story.</p>
+            <a href="/ebooks" class="intro-btn">Start your journey</a>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTED TOPAZIO STORE SECTION -->
+    <section class="section store-topazio">
+        <div class="intro-content">
+            <h2>🛒 Discover the Topazio Store</h2>
+            <p>
+                The <strong>Topazio Store</strong> is the official digital store of our ecosystem. Here you'll find
+                digital products at <strong>much more affordable prices</strong> than traditional platforms like Hotmart.
+            </p>
+            <p>
+                Since we don't pay intermediary fees, we’re able to offer <strong>real discounts</strong> using our
+                internal currencies <strong>TPC</strong> and <strong>TPV</strong>. It’s true savings for those who are part of the TopazioVerse!
+            </p>
+            <p>
+                💡 In the store you’ll find:
+            </p>
+            <ul style="text-align: left; max-width: 800px; margin: 0 auto; padding-left: 1.5rem;">
+                <li>📘 <strong>Exclusive eBooks</strong> from the Topazio saga;</li>
+                <li>🎓 <strong>Digital courses</strong> with a practical focus;</li>
+                <li>🧩 <strong>Pre-built templates and systems</strong> to customize and resell;</li>
+                <li>💡 <strong>Study materials</strong> for programming and web development.</li>
+            </ul>
+            <p>
+                Start your journey with affordable content, straight from the <strong>Topazio Store</strong>.
+            </p>
+            <a href="https://store.topazioverse.com.br" target="_blank" class="btn">🛍️ Visit the Store Now</a>
+        </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="banner-content">
+            <h2>💼 Be Part of the TopazioVerse World</h2>
+            <p>
+                In a world where crystals whisper ancient secrets and the universe's fate lies in the hands of seven
+                legendary Guardians,
+                you're invited to embark on an epic journey. <br><br>
+        Collect unique NFTs that unlock hidden stories, get eBooks revealing the heroes' origins, and join a community where magic,
+        adventure, and technology unite. <br><br>
+        ✨ Live the TopazioVerse — where every click can change the course of the legend!
+            </p>
+        </div>
+    </section>
+
+    <!-- Investor Section -->
+    <section class="section investidores">
+        <div class="intro-content">
+            <h2>📊 Opportunity for Investors</h2>
+            <p>
+                TopazioVerse is more than a story – it's a complete digital ecosystem with real growth potential and
+                scalable monetization.
+            </p>
+            <p>
+                With an internal mining system, digital store, utility NFTs, blockchain integration, and multiple ways
+                to generate user income,
+                we are ready to expand towards exchanges, games, education, and more.
+            </p>
+            <p>
+                📈 If you seek a project with purpose, innovation, and returns, check out our plans and become part of
+                the evolution.
+            </p>
+
+            <div class="pdf-links">
+                <a class="btn" href="/docs/TopazioVerse_Apresentacao_Investidores.pdf" download>📄 Presentation in
+                    Portuguese</a>
+                <a class="btn" href="/docs/TopazioVerse_Investor_Presentation_EN.pdf" download>📄 Investor Presentation
+                    (EN)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- YouTube Section -->
+    <section class="section youtube-convite">
+        <div class="intro-content">
+            <h2>📺 Follow the Legend on YouTube</h2>
+            <p>
+                Want to experience Topazio's adventures in video format? On our channel, you’ll find trailers,
+                animations, narrated readings,
+                and much more about the Crystal Guardians.
+            </p>
+            <p>
+                Join the community and discover the universe behind TopazioVerse NFTs and eBooks!
+            </p>
+            <a class="btn" href="https://www.youtube.com/@topazioverse" target="_blank">🎬 Visit YouTube Channel</a>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="section fundador">
+        <div class="fundador-conteudo">
+            <img src="img/coe.png" alt="Lyncon dos Santos Henrique – Creator of TopazioVerse" class="fundador-foto">
+            <div class="fundador-info">
+                <h3>👤 Creator of TopazioVerse</h3>
+                <p>
+                    <strong>Lyncon dos Santos Henrique</strong> is the visionary behind the crystal universe of Topazio.
+                    Driven by a passion for fantasy stories, blockchain technology, and limitless creativity,
+                    he combined literature, NFTs, and innovation to bring a unique project to life.
+                </p>
+                <p>
+                    Besides being a writer, Lyncon is a creative developer, designer, and strategist. With a bold vision
+                    to transform TopazioVerse
+                    into a complete ecosystem — including books, games, animations, cryptocurrencies, and interactive
+                    experiences —
+                    he leads every step of the journey with dedication.
+                </p>
+                <p>
+                    His motto is clear: <em>"We are not just creating products... we are forging legends."</em>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Section -->
+    <section class="section ecossistema">
+        <div class="intro-content">
+            <h2>🌐 Discover the TopazioVerse Ecosystem</h2>
+            <p>
+                TopazioVerse goes beyond a simple NFT or eBook collection. It's part of an innovative ecosystem
+                consisting of 3 interconnected platforms:
+            </p>
+            <ul style="text-align: left; max-width: 800px; margin: 0 auto; padding-left: 1.5rem;">
+                <li>✅ <strong>Topazio.pro</strong> – Earn rewards in USD by completing missions and boosting our social
+                    media.</li>
+                <li>✅ <strong>TopazioCoin.online</strong> – Create your wallet, rent miners, accumulate TPC, and
+                    withdraw in TPZ or real money.</li>
+                <li>✅ <strong>TopazioVerse.com.br</strong> – Explore the epic journey of the Crystal Guardians, collect
+                    NFTs, and read exclusive eBooks.</li>
+            </ul>
+            <p>
+                📈 <strong>Want to be part of it all?</strong> We’re looking for <strong>investor partners</strong> who
+                believe in ideas with great growth potential.
+            </p>
+            <p>
+                Join a project that combines entertainment, blockchain, and digital economy in a unique, engaging, and
+                interactive network.
+            </p>
+            <a class="btn" href="/ecossistema">🔗 View the Full Ecosystem</a>
+        </div>
+    </section>
+
+    <!-- eBooks Section -->
+    <section class="section livros-section">
+        <h2>📘 Our eBooks</h2>
+        <div class="cards">
+            <div class="card livro-card">
+                <img src="img/capa1.png" alt="Ebook 1 - Season 1">
+                <div class="livro-info">
+                    <h3>The Legend of the Crystal Guardians – Season 1</h3>
+                    <p>The call of light echoes through the lands of Topazio. Discover how it all began.</p>
+                    <a href="/ebooks" class="btn">View details</a>
+                </div>
+            </div>
+
+            <div class="card livro-card">
+                <img src="img/capa2.png" alt="Ebook 2 - Season 2">
+                <div class="livro-info">
+                    <h3>Topazio: The Legend of the Crystal Guardians – Season 2</h3>
+                    <p>When light sacrifices itself, the world must learn to shine again.</p>
+                    <a href="/ebooks" class="btn">View details</a>
+                </div>
+            </div>
+
+            <div class="card livro-card">
+                <img src="img/capa3.png" alt="Ebook 3 - Season 3">
+                <div class="livro-info">
+                    <h3>Topazio: The Legend of the Crystal Guardians – Season 3</h3>
+                    <p>If one falls... another will rise.</p>
+                    <a href="/ebooks" class="btn">View details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NFT Section -->
+    <section class="section">
+        <h2>💎 Fun NFT Collection – Crystal Guardians</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="img/emberion.png" alt="NFT Emberion">
+                <h3>Emberion – Rare</h3>
+                <p>Guardian of Flames. Access to exclusive raffles and special events.</p>
+                <a class="btn" href="/NFTs">Collect</a>
+            </div>
+
+            <div class="card">
+                <img src="img/thaurion.png" alt="NFT Thaurion">
+                <h3>Thaurion – Legendary</h3>
+                <p>Guardian of the Vortex. Full access to all benefits and direct interaction with developers.</p>
+                <a class="btn" href="/NFTs">Collect</a>
+            </div>
+
+            <div class="card">
+                <img src="img/zephirion.png" alt="NFT Zephirion">
+                <h3>Zephirion – Common</h3>
+                <p>Guardian of Winds. Access to monthly raffles and store discounts.</p>
+                <a class="btn" href="/NFTs">Collect</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

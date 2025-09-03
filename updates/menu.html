@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script src="https://unpkg.com/i18next@22.4.9/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector@7.0.1/i18nextBrowserLanguageDetector.min.js">
+    </script>
+    <script src="/js/i18n.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/menu.css">
+    <title>Menu Responsivo</title>
+</head>
+
+<body>
+    <header class="sticky-header">
+        <div class="menu-container">
+            <!-- Logo à esquerda -->
+            <a href="/index.html" class="logo-link">
+                <img src="/logo.png" alt="Logo TopazioVerse" class="logo" />
+            </a>
+
+            <!-- Nome centralizado -->
+            <div class="site-title">TopazioVerse</div>
+
+            <!-- Botão menu hambúrguer -->
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            <!-- Links do menu -->
+            <nav id="mobile-menu">
+                <a href="/index.html" data-i18n="menu.home">Início</a>
+                <a href="/ebooks" data-i18n="menu.ebooks">eBooks</a>
+                <a href="/NFTs" data-i18n="menu.nfts">NFTs</a>
+                <a href="/sobre" data-i18n="menu.about">Sobre</a>
+                <a href="/contato" data-i18n="menu.contact">Contato</a>
+            </nav>
+
+            <!-- Botões de idioma -->
+            <div class="idioma-selector">
+                <button onclick="mudarIdioma('pt')">🇧🇷</button>
+                <button onclick="mudarIdioma('en')">🇺🇸</button>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+      const toggleBtn = document.getElementById('menu-toggle');
+      const nav = document.getElementById('mobile-menu');
+
+      toggleBtn.addEventListener('click', () => {
+        nav.classList.toggle('open');
+      });
+    });
+    </script>
+</body>
+
+</html>

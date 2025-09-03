@@ -1,0 +1,22 @@
+.language-switcher {
+    position: fixed;
+    top: 80px;
+    /* Aumentado para não ficar escondido atrás do menu */
+    right: 10px;
+    z-index: 9999;
+}
+
+.language-switcher button {
+    background: #111;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.language-switcher button:hover {
+    background: #333;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGS0L16KWG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-JGS0L16KWG');
+</script>
+
+<head>
+  <script src="https://unpkg.com/i18next@22.4.9/i18next.min.js"></script>
+  <script src="https://unpkg.com/i18next-browser-languagedetector@7.0.1/i18nextBrowserLanguageDetector.min.js"></script>
+  <script src="/js/i18n.js"></script>
+
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-5D9BQ644');
+  </script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TopazioVerse – eBooks</title>
+  <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="/language.css" />
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D9BQ644" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe>
+  </noscript>
+
+  <!-- Botão de idioma -->
+  <div class="language-switcher">
+    <button onclick="changeLanguage('pt')">🇧🇷</button>
+    <button onclick="changeLanguage('en')">🇺🇸</button>
+  </div>
+
+  <!-- Menu -->
+  <div id="menu-container"></div>
+  <script>
+    fetch('../menu.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('menu-container').innerHTML = data;
+      });
+  </script>
+
+  <!-- Cabeçalho da página -->
+  <section class="intro">
+    <div class="intro-content">
+      <h2>📘 Biblioteca TopazioVerse</h2>
+      <p>
+        Explore as temporadas épicas da saga dos Guardiões de Cristal.<br>
+        Quer a coleção completa com descontos exclusivos visete a store.topazioverse.com.br          
+        Cada eBook traz segredos, batalhas e revelações que conectam você ao coração do TopazioVerse.
+      </p>
+    </div>
+  </section>
+
+  <!-- Lista de livros -->
+  <section class="section livros-detalhados">
+
+    <!-- Livro 1 -->
+    <div class="livro-linha">
+      <img src="../img/capa1.png" alt="Temporada 1">
+      <div class="info">
+        <h3>Temporada 1: O Chamado da Luz</h3>
+        <p>
+          O continente de Topazio sempre viveu em equilíbrio graças ao poder dos Sete Cristais Elementares — fontes
+          primordiais de energia que mantinham a harmonia entre luz, sombra, terra, mar, fogo, ar e vida.
+        </p>
+        <p>
+          Mas algo despertou. Algo que jamais deveria ter sido tocado. Quando o Cristal Primordial começa a trincar,
+          sete entidades ancestrais são chamadas de volta ao mundo físico — guardiões esquecidos, cada um moldado por um
+          elemento e um destino.
+        </p>
+        <p>
+          Thaurion, o minotauro sábio; Zephirion, senhor dos ventos; Glaciron, o gelo vivo das montanhas; Abyssal Shard,
+          tritão das profundezas; Emberion, a fênix das chamas; Luminor, o guerreiro da luz; e Aurelion, o cavaleiro eterno.
+        </p>
+        <p>
+          A corrupção avança silenciosamente pelas terras, mares e céus de Topazio, alterando criaturas, distorcendo
+          memórias e ameaçando consumir até mesmo os corações mais puros...
+        </p>
+        <p><em>Quando a luz falha… é nas sombras que os verdadeiros heróis se revelam.</em></p>
+        <a href="https://pay.hotmart.com/F99209782T" target="_blank" class="btn">Comprar eBook</a>
+      </div>
+    </div>
+
+    <!-- Livro 2 -->
+    <div class="livro-linha">
+      <img src="../img/capa2.png" alt="Temporada 2">
+      <div class="info">
+        <h3>Temporada 2: A Reunião dos Guardiões</h3>
+        <p>
+          Após a queda de Thaurion, a esperança parece se perder no silêncio cristalino. Mas o que parecia o fim... era
+          apenas o começo.
+        </p>
+        <p>
+          Guiados por visões, os Guardiões embarcam em uma jornada que atravessa abismos ancestrais, tempestades do
+          coração e reflexos do passado.
+        </p>
+        <p>
+          Novas alianças se formam — como o amor entre Zephirion e Nayra — enquanto fragmentos de Thaurion revelam verdades
+          ocultas.
+        </p>
+        <p><em>
+            Temporada 2 é uma saga de sentimentos, sacrifícios e conexões que ultrapassam o tempo.
+          </em></p>
+        <a href="https://pay.hotmart.com/F99210233L" class="btn">Comprar eBook</a>
+      </div>
+    </div>
+
+    <!-- Livro 3 -->
+    <div class="livro-linha">
+      <img src="../img/capa3.png" alt="Temporada 3">
+      <div class="info">
+        <h3>Temporada 3: Herança Queimada</h3>
+        <p>
+          Após descobrir a verdade sobre o passado de Kaelrik, Aurelion deve decidir se ainda acredita em seu juramento
+          como Guardião.
+        </p>
+        <p>
+          Enquanto o céu se rompe, revelando a ameaça de Raeyel, os Guardiões enfrentam ecos do passado e o despertar de
+          um poder esquecido.
+        </p>
+        <p><em>Uma batalha entre irmãos. E quando o silêncio for quebrado... o mundo de Topazio nunca mais será o mesmo.</em></p>
+        <a href="https://pay.hotmart.com/X99210452J" class="btn">Comprar eBook</a>
+      </div>
+    </div>
+
+    <!-- Livro 4 -->
+    <div class="livro-linha">
+      <img src="../img/capa4.png" alt="Temporada 4">
+      <div class="info">
+        <h3>Temporada 4: Renascimento do Elo Perdido</h3>
+        <p>
+          A luz não se apaga por completo. Após o sacrifício de Aurelion, nasce uma criança com o cristal em seu peito:
+          Lyren.
+        </p>
+        <p>
+          Luminor assume a liderança, enquanto novas ameaças surgem com o culto de Elvahar e a ascensão de Norkhiel.
+        </p>
+        <p>
+          Emberion retorna com uma chama azul que carrega mais que poder: carrega equilíbrio.
+        </p>
+        <p><em>
+            Uma nova era se aproxima. E um novo tipo de Guardião surgirá — não forjado apenas pela luz, mas pela escolha.
+          </em></p>
+        <a href="https://pay.hotmart.com/U99210589X" class="btn">Comprar eBook</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <small>© 2025 TopazioVerse. Todos os direitos reservados.</small>
+  </footer>
+
+  <script src="/language-switcher.js"></script>
+</body>
+
+</html>

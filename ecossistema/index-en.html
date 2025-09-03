@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script src="https://unpkg.com/i18next@22.4.9/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector@7.0.1/i18nextBrowserLanguageDetector.min.js">
+    </script>
+    <script src="/js/i18n.js"></script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopazioVerse Ecosystem</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/menu.css" />
+    <link rel="stylesheet" href="/language.css" />
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Language Buttons -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Global Menu -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('/menu.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('menu-container').innerHTML = data;
+            });
+    </script>
+
+    <!-- Hero Section -->
+    <section class="hero-eco">
+        <div class="hero-eco-content">
+            <h1>🌐 Welcome to the TopazioVerse Ecosystem</h1>
+            <p>
+                Three portals. One universe. Welcome to <strong>TopazioVerse</strong>, where epic storytelling,
+                cutting-edge technology, and real opportunities merge into a unique experience.<br><br>
+
+                Today, the TopazioVerse ecosystem already has its own real cryptocurrency —
+                <strong>TopazioCoin (TPZ)</strong>, based on the <em>BNB Chain</em>, with audited smart contract,
+                governance, staking, and an advanced security system. 5 million tokens were issued in the initial phase,
+                with a portion reserved for rewards and the possibility of issuing up to <strong>30 million</strong> in
+                total.<br><br>
+
+                At the heart of the project is the <strong>Crystal Guardians</strong> NFT collection — unique characters
+                with different rarities and real utility within the ecosystem, such as access to raffles, discounts, and
+                exclusive content. Other collections are already in development.<br><br>
+
+                The narrative that drives this universe includes <strong>4 complete seasons</strong>, each available as
+                e-books and soon in physical book format. The saga
+                <em>“Topazio – The Legend of the Crystal Guardians”</em> is already available online, and new seasons
+                are being written. In addition, the parallel series <strong>“Origins”</strong> reveals the past of the
+                seven guardians in intense adventures — the first season (about Thaurion) is already available, and the
+                next, with Emberion, is in production.<br><br>
+
+                All of this is being adapted into audiovisual format on our <strong>YouTube channel</strong>, with
+                AI-generated narration and an engaging approach that turns books into epic episodes.<br><br>
+
+                The ecosystem is composed of three interconnected websites:<br><br>
+
+                🔷 <strong>topazioverse.com.br</strong>: the main portal with books, NFTs, lore, and all the Topazio
+                universe mythology.<br>
+                🔷 <strong>topazio.pro</strong>: the mission platform where you earn rewards in <strong>USD, TPZ</strong>,
+                and <strong>TPC</strong> by helping promote the project.<br>
+                🔷 <strong>topaziocoin.online</strong>: the financial center of the ecosystem with:<br>
+                – TPC mining system<br>
+                – Digital wallet with balance in <strong>TPZ</strong><br>
+                – Three internal currencies with specific functions:<br>
+                ➔ <strong>TPB</strong>: bonus currency for helping grow the project on social media<br>
+                ➔ <strong>TPV</strong>: used to purchase mining plans<br>
+                ➔ <strong>TPC</strong>: the main currency that can be exchanged for <strong>real money</strong>,
+                <strong>TPZ</strong>, or used directly in the
+                <strong><a href="https://store.topazioverse.com.br" target="_blank">Topazio Store</a></strong>, the
+                project’s official store where you’ll find eBooks, courses, templates, and exclusive content with
+                discounts for those using TPC.<br><br>
+
+                <strong>TopazioVerse</strong> is more than just a project... it’s an expanding world where every
+                interaction matters, every story has impact, and every guardian could be you. 🚀
+            </p>
+        </div>
+    </section>
+
+    <!-- Portal Cards -->
+    <section class="cards-eco">
+        <div class="eco-card">
+            <h3>🎯 Topazio.Pro</h3>
+            <p>Earn coins by completing missions and helping the project grow. USD withdrawals, real engagement.</p>
+            <a href="https://topazio.pro" target="_blank" class="btn">Go to Topazio.Pro</a>
+        </div>
+        <div class="eco-card">
+            <h3>💼 TopazioCoin.Online</h3>
+            <p>Create your TPZ wallet, rent miners, accumulate TPC, and exchange it for crypto or digital products.</p>
+            <a href="https://topaziocoin.online" target="_blank" class="btn">Access Wallet</a>
+        </div>
+        <div class="eco-card">
+            <h3>📚 TopazioVerse.com.br</h3>
+            <p>The legend portal. Discover the books, NFTs, and the story of the Crystal Guardians.</p>
+            <a href="https://topazioverse.com.br" class="btn" target="_blank">Visit Portal</a>
+        </div>
+
+        <!-- NEW CARD: Topazio Store -->
+        <div class="eco-card store-card">
+            <h3>🛍️ Topazio Store</h3>
+            <p>The official digital store of the Topazio ecosystem, where you can use TPC, TPV, and soon TPZ to purchase
+                digital products like courses, eBooks, templates, semi-ready systems, and study content for programming
+                languages.</p>
+            <p>Get <strong>exclusive discounts</strong> when paying with internal currencies, and explore a store
+                connected directly to your wallet and your evolution within TopazioVerse.</p>
+            <a href="https://store.topazioverse.com.br" class="btn" target="_blank">🛒 Visit Store</a>
+        </div>
+    </section>
+
+    <!-- Investors -->
+    <section class="invest-eco">
+        <h2>📈 Why Invest in TopazioVerse?</h2>
+        <p>We are building an ecosystem that brings together literature, blockchain, and real rewards. All integrated in
+            a network with global reach potential.</p>
+        <p>We’re looking for <strong>partners and investors</strong> to grow with our community.</p>
+        <a class="btn" href="mailto:contato@topazioverse.com.br">📬 I want to invest</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

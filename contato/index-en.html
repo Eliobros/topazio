@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGS0L16KWG"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-JGS0L16KWG');
+</script>
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+    w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var f = d.getElementsByTagName(s)[0],
+      j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+  })(window, document, 'script', 'dataLayer', 'GTM-5D9BQ644');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopazioVerse – Contact</title>
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/language.css" />
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D9BQ644" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+
+    <!-- Botão de idioma -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Menu -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('../menu.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('menu-container').innerHTML = data;
+      });
+    </script>
+
+    <!-- Intro -->
+    <section class="intro">
+        <div class="intro-content">
+            <h2>📬 Get in Touch</h2>
+            <p>
+                Got a question, suggestion, or want to collaborate with TopazioVerse?<br>
+        Reach out to us!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contato-box">
+        <h3>📧 Email</h3>
+        <p>contact@topazioverse.com.br</p>
+
+        <h3>📧 Support</h3>
+        <p>support@topazioverse.com.br</p>
+
+        <h3>📱 Social Media</h3>
+        <ul class="social-list">
+            <li><a href="#">Instagram: @topaziocoin</a></li>
+            <li><a href="#">YouTube: /TopazioVerse</a></li>
+            <li><a href="#">TikTok: @topazioverse</a></li>
+            <li><a href="#">Facebook: topazioverse</a></li>
+        </ul>
+
+        <h3>💬 Send us a Message</h3>
+        <form class="formulario" action="#" method="post">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+            <textarea name="message" rows="5" placeholder="Type your message..." required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGS0L16KWG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-JGS0L16KWG');
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopazioVerse – eBooks</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/language.css" />
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D9BQ644" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Dynamic Menu -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('../menu.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('menu-container').innerHTML = data;
+      });
+    </script>
+
+    <!-- Header -->
+    <section class="intro">
+        <div class="intro-content">
+            <h2>📘 TopazioVerse Library</h2>
+            <p>
+                Explore the epic seasons of the Crystal Guardians saga.<br>
+                Want the complete collection with exclusive discounts? Visit store.topazioverse.com.br
+        Each eBook brings secrets, battles, and revelations that connect you to the heart of TopazioVerse.
+            </p>
+        </div>
+    </section>
+
+    <!-- Book List -->
+    <section class="section livros-detalhados">
+
+        <!-- Book 1 -->
+        <div class="livro-linha">
+            <img src="../img/capa1.png" alt="Season 1">
+            <div class="info">
+                <h3>Season 1: The Call of Light</h3>
+                <p>The continent of Topazio always lived in balance thanks to the power of the Seven Elemental Crystals
+                    — sources of energy that kept harmony between light, shadow, earth, sea, fire, air, and life.</p>
+                <p>But something awakened. When the Primordial Crystal begins to crack, seven forgotten guardians are
+                    summoned back — each shaped by an element and a destiny.</p>
+                <p>Thaurion, Zephirion, Glaciron, Abyssal Shard, Emberion, Luminor, and Aurelion must face corruption,
+                    monsters, and inner battles to restore the balance.</p>
+                <p><em>When light fails… it’s in the shadows that true heroes arise.</em></p>
+                <a href="https://pay.hotmart.com/F99209782T" target="_blank" class="btn">Buy eBook</a>
+            </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="livro-linha">
+            <img src="../img/capa2.png" alt="Season 2">
+            <div class="info">
+                <h3>Season 2: The Guardians' Reunion</h3>
+                <p>After Thaurion's fall, hope seems lost. But visions guide the Guardians toward a greater destiny.</p>
+                <p>New bonds form, truths emerge, and the name Raeyel begins to echo across Topazio. The Bastille of
+                    Forgetting awakens something ancient.</p>
+                <p><em>Sometimes you must lose a part of yourself… to save who you love.</em></p>
+                <a href="https://pay.hotmart.com/F99210233L" class="btn">Buy eBook</a>
+            </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="livro-linha">
+            <img src="../img/capa3.png" alt="Season 3">
+            <div class="info">
+                <h3>Season 3: Burned Legacy</h3>
+                <p>"If one falls... the other rises." But when Kaelrik is lost to corruption, Aurelion must make a
+                    choice.</p>
+                <p>The Guardians face shadows of memory and the awakening of Raeyel. Not all wounds are physical. Not
+                    all victories feel like triumph.</p>
+                <a href="https://pay.hotmart.com/X99210452J" class="btn">Buy eBook</a>
+            </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="livro-linha">
+            <img src="../img/capa4.png" alt="Season 4">
+            <div class="info">
+                <h3>Season 4: Rebirth of the Lost Link</h3>
+                <p>After Aurelion’s sacrifice, leadership falls on Luminor. But light returns in unexpected ways —
+                    through a child born with a crystal in his chest: Lyren.</p>
+                <p>As old enemies rise, Emberion returns with a blue flame of balance, and a new age begins to take
+                    form.</p>
+                <a href="https://pay.hotmart.com/U99210589X" class="btn">Buy eBook</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGS0L16KWG"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-JGS0L16KWG');
+</script>
+
+<head>
+    <script src="https://unpkg.com/i18next@22.4.9/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector@7.0.1/i18nextBrowserLanguageDetector.min.js">
+    </script>
+    <script src="/js/i18n.js"></script>
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-5D9BQ644');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TopazioVerse – NFTs</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/language.css" />
+</head>
+
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5D9BQ644" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+
+    <!-- Menu -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('../menu.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('menu-container').innerHTML = data;
+      });
+    </script>
+
+    <!-- Intro -->
+    <section class="intro">
+        <div class="intro-content">
+            <h2>💎 Crystal Guardians</h2>
+            <p>
+                Each NFT represents one of the legendary guardians of the world of Topazio. By collecting, you not only
+                acquire a digital artwork — you connect to an epic story, unlock exclusive benefits, and become part of
+                the expanded TopazioVerse universe.
+            </p>
+            <p style="margin-top: 20px;">
+                <strong>Important:</strong> the minting system works sequentially for each rarity category. This means
+                that when minting a <strong>common</strong>, <strong>rare</strong>, or <strong>legendary</strong> NFT,
+                you will automatically receive the next one available in that rarity, according to the predefined order
+                in the smart contract.
+            </p>
+            <p>
+                For example: when choosing to mint a <strong>rare</strong> NFT, the system may deliver Emberion or
+                Aurelion, depending on the current sequence. The same goes for <strong>common</strong> NFTs, which
+                include characters like Zephirion, Glaciron, Abyssal Shard, and Luminor.
+            </p>
+            <p>
+                This approach ensures fairness in the distribution process, respecting the selected rarity while keeping
+                a bit of surprise about which character you'll receive.
+            </p>
+        </div>
+    </section>
+
+    <!-- NFTs Section -->
+    <section class="section nfts-detalhadas">
+
+        <!-- 🟣 Legendary -->
+        <div class="nft-linha">
+            <img src="../img/thaurion.png" alt="NFT Thaurion">
+            <div class="info">
+                <h3>Thaurion <span class="rarity lendario">Legendary</span></h3>
+                <p>Access to all previous advantages and direct interaction with the developers.</p>
+                <button class="btn" onclick="mintPersonagem(0)">Mint</button>
+            </div>
+        </div>
+
+        <!-- 🟡 Rare -->
+        <div class="nft-linha">
+            <img src="../img/emberion.png" alt="NFT Emberion">
+            <div class="info">
+                <h3>Emberion <span class="rarity raro">Rare</span></h3>
+                <p>Access to exclusive raffles and special events.</p>
+                <button class="btn" onclick="mintPersonagem(1)">Mint</button>
+            </div>
+        </div>
+
+        <div class="nft-linha">
+            <img src="../img/aurelion.png" alt="NFT Aurelion">
+            <div class="info">
+                <h3>Aurelion <span class="rarity raro">Rare</span></h3>
+                <p>Access to exclusive raffles and special events.</p>
+                <button class="btn" onclick="mintPersonagem(1)">Mint</button>
+            </div>
+        </div>
+
+        <!-- ⚪ Common -->
+        <div class="nft-linha">
+            <img src="../img/zephirion.png" alt="NFT Zephirion">
+            <div class="info">
+                <h3>Zephirion <span class="rarity comum">Common</span></h3>
+                <p>Access to monthly raffles and store discounts.</p>
+                <button class="btn" onclick="mintPersonagem(2)">Mint</button>
+            </div>
+        </div>
+
+        <div class="nft-linha">
+            <img src="../img/glaciron.png" alt="NFT Glaciron">
+            <div class="info">
+                <h3>Glaciron <span class="rarity comum">Common</span></h3>
+                <p>Access to monthly raffles and store discounts.</p>
+                <button class="btn" onclick="mintPersonagem(2)">Mint</button>
+            </div>
+        </div>
+
+        <div class="nft-linha">
+            <img src="../img/abyssal shard.png" alt="NFT Abyssal Shard">
+            <div class="info">
+                <h3>Abyssal Shard <span class="rarity comum">Common</span></h3>
+                <p>Access to monthly raffles and store discounts.</p>
+                <button class="btn" onclick="mintPersonagem(2)">Mint</button>
+            </div>
+        </div>
+
+        <div class="nft-linha">
+            <img src="../img/luminor.png" alt="NFT Luminor">
+            <div class="info">
+                <h3>Luminor <span class="rarity comum">Common</span></h3>
+                <p>Access to monthly raffles and store discounts.</p>
+                <button class="btn" onclick="mintPersonagem(2)">Mint</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Status -->
+    <div id="status-box" style="text-align:center; margin-top: 20px;"></div>
+
+    <!-- Mint Modal -->
+    <div id="nft-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%;
+    background-color:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:9999;">
+        <div style="background:#1a1a2e; padding:30px; border-radius:10px; text-align:center;">
+            <h2 style="color:#FFD700;">🎉 NFT Minted!</h2>
+            <img id="nft-image" src="" alt="NFT Minted" style="width:200px; border-radius:10px; margin:20px 0;">
+            <p><a id="tx-link" href="#" target="_blank" style="color:#a35aff; font-weight:bold;">View transaction</a>
+            </p>
+            <button onclick="closeModal()" style="margin-top:15px; padding:10px 20px; background:#822eff; color:white; border:none; border-radius:5px;">Close</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <!-- Web3 -->
+    <script src="https://cdn.jsdelivr.net/npm/web3@latest/dist/web3.min.js"></script>
+    <script>
+        const contractAddress = "0xd1b10E65c7CbB9dC35219941629B625865cf4F4D";
+    const abi = [
+      {
+        "inputs": [
+          {
+            "internalType": "enum CrystalGuardians.Raridade",
+            "name": "raridade",
+            "type": "uint8"
+          }
+        ],
+        "name": "mint",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      }
+    ];
+
+    function closeModal() {
+      document.getElementById("nft-modal").style.display = "none";
+    }
+
+    async function mintPersonagem(raridade) {
+      const statusBox = document.getElementById("status-box");
+      statusBox.innerHTML = '<p style="color:#FFD700;">⏳ Minting NFT...</p>';
+
+      if (typeof window.ethereum === 'undefined') {
+        statusBox.innerHTML = '<p style="color:red;">⚠️ MetaMask not detected.</p>';
+        return;
+      }
+
+      const web3 = new Web3(window.ethereum);
+      await window.ethereum.request({ method: 'eth_requestAccounts' });
+      const accounts = await web3.eth.getAccounts();
+      const contract = new web3.eth.Contract(abi, contractAddress);
+
+      let valorBNB = "0.02";
+      if (raridade === 0) valorBNB = "0.07";
+      else if (raridade === 1) valorBNB = "0.04";
+
+      const mintPrice = web3.utils.toWei(valorBNB, "ether");
+
+      try {
+        const tx = await contract.methods.mint(raridade).send({
+          from: accounts[0],
+          value: mintPrice
+        });
+
+        const txHash = tx.transactionHash;
+        const txLink = `https://bscscan.com/tx/${txHash}`;
+        document.getElementById("tx-link").href = txLink;
+
+        let imgSrc = "";
+        if (raridade === 0) imgSrc = "../img/thaurion.png";
+        else if (raridade === 1) imgSrc = "../img/emberion.png";
+        else imgSrc = "../img/zephirion.png";
+
+        document.getElementById("nft-image").src = imgSrc;
+        document.getElementById("nft-modal").style.display = "flex";
+
+        window.open(`https://twitter.com/intent/tweet?text=I just minted a Crystal Guardian NFT on TopazioVerse! Check the transaction: ${txLink}`, '_blank');
+
+        statusBox.innerHTML = '<p style="color:lightgreen;">✅ NFT successfully minted!</p>';
+      } catch (error) {
+        statusBox.innerHTML = `<p style="color:red;">❌ Minting error: ${error.message}</p>`;
+      }
+    }
+    </script>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

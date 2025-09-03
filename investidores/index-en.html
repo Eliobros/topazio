@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invest in TopazioVerse</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="/language.css" />
+    <link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Botões de idioma -->
+    <div class="language-switcher">
+        <button onclick="changeLanguage('pt')">🇧🇷</button>
+        <button onclick="changeLanguage('en')">🇺🇸</button>
+    </div>
+
+    <!-- Menu dinâmico -->
+    <div id="menu-container"></div>
+    <script>
+        fetch('/menu.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('menu-container').innerHTML = data);
+    </script>
+
+    <!-- Introdução -->
+    <section class="section">
+        <div class="intro-content">
+            <h1>🚀 Invest in TopazioVerse</h1>
+            <p>
+                TopazioVerse is more than just a collection of NFTs or a digital idea — it’s a visionary ecosystem that
+                merges blockchain technology, original storytelling, digital gamified economy, and interactive platforms
+                with multiple sources of real revenue.
+            </p>
+            <p>
+                In just a few months, the project has launched three platforms, a verified token (TPZ), staking
+                contracts, full fantasy books, utility NFTs, and a mining economy. This shows our rapid execution and
+                serious commitment.
+            </p>
+            <p>
+                We now invite strategic investors and partners to join the next generation of Web3 experiences. If you
+                value innovation, real-world application, and growth — this is your opportunity.
+            </p>
+        </div>
+    </section>
+
+    <!-- Destaques -->
+    <section class="section destaques">
+        <div class="cards">
+            <div class="card">
+                <h3>🌐 Integrated Ecosystem</h3>
+                <p>Three synergistic platforms: <strong>TopazioVerse.com.br</strong> (lore + NFTs),
+                    <strong>TopazioCoin.online</strong> (wallet + mining), and <strong>Topazio.pro</strong> (missions +
+                    rewards).</p>
+            </div>
+            <div class="card">
+                <h3>🪙 Real Token Infrastructure</h3>
+                <p><strong>TPZ</strong> is live on BNB Smart Chain with staking and emission control.
+                    <strong>TPC</strong> is already mined and may evolve into a blockchain token.</p>
+            </div>
+            <div class="card">
+                <h3>📘 Original IP & Storytelling</h3>
+                <p>Four seasons of "The Legend of the Crystal Guardians" + Origins series. Adaptable into games,
+                    animation, or licensed products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Motivos para investir -->
+    <section class="section">
+        <div class="intro-content">
+            <h2>📈 Why Invest in TopazioVerse?</h2>
+            <p>
+                TopazioVerse is an active project with proven growth and scalable potential. Here’s what makes it a
+                strong investment:
+            </p>
+            <ul style="text-align: left; max-width: 800px; margin: 0 auto; padding-left: 1.5rem;">
+                <li>✅ Real infrastructure already in operation</li>
+                <li>✅ Verified TPZ token with staking and emission control</li>
+                <li>✅ Mining system, internal economy, and active community</li>
+                <li>✅ Digital store, NFTs with real benefits, and affiliate program</li>
+                <li>✅ Original content ready for multimedia expansion</li>
+                <li>✅ Roadmap includes game integration, animation, and educational platform</li>
+                <li>✅ Fast development and committed leadership</li>
+            </ul>
+            <p>
+                We seek visionaries and strategic partners to help shape the future of TopazioVerse.
+            </p>
+        </div>
+    </section>
+
+    <!-- Apresentações -->
+    <section class="section">
+        <div class="intro-content">
+            <h2>📄 Investor Deck Downloads</h2>
+            <div class="pdf-links">
+                <a class="btn" href="/docs/TopazioVerse_Apresentacao_Investidores.pdf" download>📘 Portuguese
+                    Version</a>
+                <a class="btn" href="/docs/TopazioVerse_Investor_Presentation_EN.pdf" download>📘 English Version</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section">
+        <div class="intro-content">
+            <h2>📞 Contact the Founder</h2>
+            <p>If you are ready to partner or invest, reach out:</p>
+            <p><strong>Email:</strong> fundador@topazioverse.com.br</p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/5515996557947" target="_blank">+55 15 99655-7947</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <small>© 2025 TopazioVerse. All rights reserved.</small>
+    </footer>
+
+    <script src="/language-switcher.js"></script>
+</body>
+
+</html>

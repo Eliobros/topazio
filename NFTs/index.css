@@ -1,0 +1,210 @@
+/* ------------------ BASE ------------------ */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f0f1c;
+    color: white;
+}
+
+.section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    margin-top: 60px;
+    color: #777;
+}
+
+/* ------------------ INTRO ------------------ */
+.intro {
+    background: linear-gradient(to right, #2b1055, #7597de);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.intro-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #eee;
+    text-align: justify;
+}
+
+/* ------------------ NFTS EM LINHA ------------------ */
+.nfts-detalhadas {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.nft-linha {
+    display: flex;
+    gap: 30px;
+    background: #1a1a2e;
+    border-radius: 12px;
+    padding: 30px;
+    align-items: flex-start;
+    box-shadow: 0 0 20px #00000060;
+    transition: transform 0.3s ease;
+}
+
+.nft-linha:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 25px #822eff55;
+}
+
+.nft-linha img {
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00000080;
+    flex-shrink: 0;
+}
+
+.nft-linha .info {
+    flex: 1;
+}
+
+.nft-linha h3 {
+    color: #FFD700;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.nft-linha .raridade,
+.nft-linha .rarity {
+    font-size: 0.85rem;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+/* Cores por raridade */
+.raro {
+    background-color: #FFD700;
+    color: #1a1a1a;
+}
+
+.lendario {
+    background-color: #822eff;
+    color: white;
+}
+
+.comum {
+    background-color: #999;
+    color: white;
+}
+
+.nft-linha p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ------------------ BOTÃO ------------------ */
+.btn {
+    background: #822eff;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #a35aff;
+}
+
+/* ------------------ RESPONSIVO ------------------ */
+@media (max-width: 768px) {
+    .intro h2 {
+        font-size: 2rem;
+    }
+
+    .intro p {
+        font-size: 1rem;
+    }
+
+    .nft-linha {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .nft-linha img {
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 20px;
+    }
+
+    .nft-linha .info {
+        padding-top: 0;
+    }
+}
+
+/* ------------------ MINT BOX ------------------ */
+.mint-box {
+    background: #1a1a2e;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-shadow: 0 0 20px #00000060;
+}
+
+.mint-box h3 {
+    color: #FFD700;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.mint-box p {
+    color: #ccc;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.mint-box select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: none;
+    background: #272742;
+    color: white;
+}
+
+.mint-box .btn {
+    background: #822eff;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.mint-box .btn:hover {
+    background: #a35aff;
+}
